@@ -58,6 +58,8 @@ main { display: grid; gap: 20px; margin-top: 36px; }
 
 .launcher { background: linear-gradient(140deg, #1b2030 20%, #2f2260 100%); }
 .puffer { width: 62%; margin: 0 auto 20px; }
+.coin { width: 96px; margin: 24px 0 -8px 24px; image-rendering: pixelated; }
+.status { color: var(--lime); font-weight: 650; }
 .games { padding: 0 24px 24px; }
 .games h3 { margin-bottom: 12px; color: var(--dim); font-size: 1rem; font-weight: 500; }
 .games ul { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 10px; list-style: none; }
@@ -74,8 +76,9 @@ main { display: grid; gap: 20px; margin-top: 36px; }
 
 @media (min-width: 620px) {
   .body { padding: 32px; }
-  .launcher { display: grid; grid-template-columns: minmax(0, 1fr) 40%; align-items: center; }
+  .split { display: grid; grid-template-columns: minmax(0, 1fr) 40%; align-items: center; }
   .puffer { width: 100%; margin: 0; padding: 20px 20px 12px 0; }
+  .coin { order: 1; width: 128px; margin: 0 auto; }
   .games { grid-column: 1 / -1; padding: 0 32px 32px; }
   .games ul { gap: 16px; }
 }
